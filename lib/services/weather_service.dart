@@ -4,7 +4,7 @@ import 'package:geolocator/geolocator.dart';
 import '../models/weather_model.dart';
 
 class WeatherService {
-  final String apiKey = "e8ee08a54821f4bdfdc16be7d24cef82";
+  final String apiKey = "";
   final String baseUrl = 'https://api.openweathermap.org/data/2.5/weather';
 
   Future<Position> _getCurrentLocation() async {
@@ -55,3 +55,4 @@ class WeatherService {
     return 'https://openweathermap.org/img/wn/$icon@2x.png';
   }
 }
+
