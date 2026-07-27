@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
-import 'package:todo/screens/calendar_view_screen.dart';
-import 'package:todo/theme/app_theme.dart';
+import 'package:todo_weather_app/screens/calendar_view_screen.dart';
+import 'package:todo_weather_app/theme/app_theme.dart';
 import '../providers/task_provider.dart';
 import '../models/task.dart';
 import 'add_edit_task_screen.dart';
@@ -41,7 +41,7 @@ class _TaskListScreenState extends State<TaskListScreen>
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Todo App'),
+        title: const Text('Todo List and Weather'),
         actions: [
           // Calendar button
           IconButton(

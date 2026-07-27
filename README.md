@@ -74,8 +74,8 @@ Only the Android runner is committed, so other platform builds are not configure
 ## Installation
 
 ```bash
-git clone https://github.com/noaman03/todo-list-weather-api.git
-cd todo-list-weather-api
+git clone https://github.com/noaman03/todo-list-and-weather.git
+cd todo-list-and-weather
 flutter pub get
 ```
 
