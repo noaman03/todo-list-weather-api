@@ -2,6 +2,10 @@
 
 An offline-first Flutter task manager with SQLite persistence, scheduled local reminders, calendar views, and a GPS-based OpenWeatherMap panel.
 
+[![Download Android demo APK](https://img.shields.io/badge/download-Android%20demo%20APK-2ea44f?logo=android&logoColor=white)](https://github.com/noaman03/todo-list-and-weather/releases/download/v1.0.0-demo.1/Todo-Weather-v1.0.0-demo.1.apk)
+
+The APK is a debug-signed portfolio prerelease for side-loading and evaluation, not a production or Play Store build. The public build contains no OpenWeather API key, so weather remains disabled until configured.
+
 ## Project Status
 
 Task storage and task-management interfaces are implemented locally. Weather integration is present in code but is not ready to run from a fresh clone because the OpenWeatherMap API key is an empty source-code value and no runtime configuration mechanism is implemented.
@@ -9,14 +13,10 @@ Task storage and task-management interfaces are implemented locally. Weather int
 ## Screenshots
 
 <p align="center">
-  <img width="180" alt="Todo application task list interface" src="https://github.com/user-attachments/assets/c1fc3c16-13d9-4fa1-9c80-76f362cd719a">
-  <img width="180" alt="Todo application task editor interface" src="https://github.com/user-attachments/assets/06b136b5-65a2-4e1c-9208-6bfdef7d313a">
-  <img width="180" alt="Todo application task status interface" src="https://github.com/user-attachments/assets/73077ea1-a1c7-4373-8c13-272f0ddbb07a">
-</p>
-
-<p align="center">
-  <img width="180" alt="Todo application calendar interface" src="https://github.com/user-attachments/assets/c3de9579-ae04-417b-ab37-b899c31df5e6">
-  <img width="180" alt="Todo application weather interface" src="https://github.com/user-attachments/assets/8a59440e-9a32-499d-94d5-f43822158b7e">
+  <img width="180" alt="Todo application task list and weather summary" src="docs/screenshots/todo-home.webp">
+  <img width="180" alt="Todo application due-date selector" src="docs/screenshots/todo-due-date.webp">
+  <img width="180" alt="Todo application reminder-time selector" src="docs/screenshots/todo-time.webp">
+  <img width="180" alt="Todo application calendar view" src="docs/screenshots/todo-calendar.webp">
 </p>
 
 ## Features
