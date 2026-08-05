@@ -3,6 +3,7 @@
 An offline-first Flutter task manager with SQLite persistence, scheduled local reminders, calendar views, and a GPS-based OpenWeatherMap panel.
 
 [![Download Android demo APK](https://img.shields.io/badge/download-Android%20demo%20APK-2ea44f?logo=android&logoColor=white)](https://github.com/noaman03/todo-list-and-weather/releases/download/v1.0.0-demo.1/Todo-Weather-v1.0.0-demo.1.apk)
+[![Watch demo video](https://img.shields.io/badge/watch-demo%20video-e63946?logo=youtube&logoColor=white)](https://github.com/noaman03/todo-list-and-weather/releases/download/v1.0.0-demo.1/Todo-Weather-Demo.webm)
 
 The APK is a debug-signed portfolio prerelease for side-loading and evaluation, not a production or Play Store build. The public build contains no OpenWeather API key, so weather remains disabled until configured.
 
@@ -17,6 +18,8 @@ Task storage and task-management interfaces are implemented locally. Weather int
   <img width="180" alt="Todo application due-date selector" src="docs/screenshots/todo-due-date.webp">
   <img width="180" alt="Todo application reminder-time selector" src="docs/screenshots/todo-time.webp">
   <img width="180" alt="Todo application calendar view" src="docs/screenshots/todo-calendar.webp">
+  <img width="180" alt="Todo application add-task form with due date and reminder time" src="docs/screenshots/todo-add-task.jpg">
+  <img width="180" alt="Todo application dark theme task list and weather summary" src="docs/screenshots/todo-home-dark.jpg">
 </p>
 
 ## Features
